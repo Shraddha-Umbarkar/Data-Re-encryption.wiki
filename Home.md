@@ -3,6 +3,7 @@ Welcome to the Data-Re-encryption wiki!
 The deployment of cloud storage services has significant benefits in managing data for users. However, it also causes many security concerns, and one of them is data integrity.Public verification techniques can enable a user to employ a third-party auditor to verify the data integrity on behalf of her/him, whereas existing public verification schemes are vulnerable to procrastinating auditors who may not perform verification’s on time. Furthermore, most of public verification schemes are constructed on the public key infrastructure (PKI), and thereby suffer from certificate management problem.
 
 Objectives
+
 • To design approach for public verification technique transaction where system store all data into block chain manner.
 • To create a fog computing environment hierarchy for parallel data processing for end users applications.
 • To develop an encrypted data and Re-Encryption Approach over in cloud environment
