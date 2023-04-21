@@ -5,9 +5,13 @@ The deployment of cloud storage services has significant benefits in managing da
 Objectives
 
 • To design approach for public verification technique transaction where system store all data into block chain manner.
+
 • To create a fog computing environment hierarchy for parallel data processing for end users applications.
-• To develop an encrypted data and Re-Encryption Approach over in cloud environment
+
+• To develop an encrypted data and Re-Encryption Approach over in cloud environment.
+
 • To design and implement own SHA family block for whole block chain.
+
 • To design and implement a new mining technique for generate new block for each transaction.
 
 ![Screenshot (44)](https://user-images.githubusercontent.com/82043081/233565978-3e0b747c-fe38-4d8d-a5d3-32bd43f020b2.png)
