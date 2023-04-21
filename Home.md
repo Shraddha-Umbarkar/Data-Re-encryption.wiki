@@ -1,4 +1,7 @@
 Welcome to the Data-Re-encryption wiki!
+
+The deployment of cloud storage services has significant benefits in managing data for users. However, it also causes many security concerns, and one of them is data integrity.Public verification techniques can enable a user to employ a third-party auditor to verify the data integrity on behalf of her/him, whereas existing public verification schemes are vulnerable to procrastinating auditors who may not perform verification’s on time. Furthermore, most of public verification schemes are constructed on the public key infrastructure (PKI), and thereby suffer from certificate management problem
+
 ![Screenshot (44)](https://user-images.githubusercontent.com/82043081/233565978-3e0b747c-fe38-4d8d-a5d3-32bd43f020b2.png)
 ![Screenshot (45)](https://user-images.githubusercontent.com/82043081/233568051-bdeac57f-e5ee-40ed-836a-9d4d0f1bc691.png)
 ![Screenshot (47)](https://user-images.githubusercontent.com/82043081/233568880-d3fdb2e5-832c-4775-8516-e61cbb0ea356.png)
